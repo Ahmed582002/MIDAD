@@ -1,3 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- App -->
     <string name="app_name">MIDAD</string>
+    <string name="app_tagline">Where Knowledge Flows</string>
+
+    <!-- Authentication -->
+    <string name="get_started">Get started</string>
+    <string name="sign_in">Sign in</string>
+    <string name="create_account">Create account</string>
+    <string name="name">Full name</string>
+    <string name="email">Email address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="continue_google">Continue with Google</string>
+    <string name="continue_guest">Continue as Guest</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="dont_have_account">Dont have an account?</string>
+
+    <!-- Interests -->
+    <string name="choose_interests">Choose your interests</string>
+    <string name="choose_language">Choose your language</string>
+    <string name="continue_text">Continue</string>
+    <string name="skip">Skip</string>
+    <string name="arabic_literature">Arabic Literature</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="explore">Explore</string>
+    <string name="plans">Plans</string>
+    <string name="library">Library</string>
+    <string name="community">Community</string>
+
+    <!-- Home -->
+    <string name="recommended">Recommended</string>
+    <string name="continue_reading">Continue reading</string>
+    <string name="borrow_online">Borrow online</string>
+    <string name="next_reading_plan">Next reading plan</string>
+    <string name="trending">Trending</string>
+    <string name="reading_summary">Reading summary</string>
+    <string name="popular_authors">Popular authors</string>
+
+    <!-- Explore -->
+    <string name="books">Books</string>
+    <string name="authors">Authors</string>
+    <string name="filters">Filters</string>
+    <string name="sort_by">Sort by</string>
+    <string name="results">Results</string>
+    <string name="no_cover">No cover available</string>
+    <string name="minimum_rating">Minimum rating</string>
+    <string name="publication_year">Publication year</string>
+    <string name="borrowable_only">Borrowable only</string>
+    <string name="reset">Reset</string>
+    <string name="apply">Apply</string>
+
+    <!-- Book details -->
+    <string name="rating">Rating</string>
+    <string name="want_to_read">Want to read</string>
+    <string name="reading">Reading</string>
+    <string name="read">Read</string>
+    <string name="add_to_collection">Add to collection</string>
+    <string name="create_plan">Create plan</string>
+    <string name="description">Description</string>
+    <string name="first_sentence">First sentence</string>
+    <string name="subjects">Subjects</string>
+    <string name="places">Places</string>
+    <string name="characters">Characters</string>
+    <string name="other_editions">Other editions</string>
+    <string name="publisher">Publisher</string>
+    <string name="isbn">ISBN</string>
+
+    <!-- Reading plans -->
+    <string name="all">All</string>
+    <string name="completed">Completed</string>
+    <string name="will_read">Will Read</string>
+    <string name="new_plan">New plan</string>
+    <string name="reading_dashboard">Reading dashboard</string>
+    <string name="total_pages">Total pages</string>
+    <string name="target_date">Target date</string>
+    <string name="reminder_schedule">Reminder schedule</string>
+    <string name="goal_note">Goal note</string>
+    <string name="current_page">Current page</string>
+    <string name="save">Save</string>
+    <string name="reschedule">Reschedule</string>
+    <string name="add_google_calendar">Add to Google Calendar</string>
+    <string name="delete">Delete</string>
+
+    <!-- Library -->
+    <string name="favorites">Favorites</string>
+    <string name="collections">Collections</string>
+    <string name="edit">Edit</string>
+    <string name="add_books">Add books</string>
+    <string name="category">Category</string>
+
+    <!-- Community -->
+    <string name="new_post">New post</string>
+    <string name="publish">Publish</string>
+    <string name="attach_book">Attach book</string>
+    <string name="attach_image">Attach image</string>
+    <string name="report">Report</string>
+    <string name="guest_restricted">Sign in to join the community</string>
+    <string name="keep_browsing">Keep browsing</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="theme">Theme</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="system">System</string>
+    <string name="sync">Sync</string>
+    <string name="clear_cache">Clear cache</string>
+    <string name="log_out">Log out</string>
+    <string name="delete_account">Delete account</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="bio">Bio</string>
+
+    <!-- Dashboard -->
+    <string name="pages_read">Pages read</string>
+    <string name="active_plans">Active plans</string>
+    <string name="monthly_pages">Monthly pages</string>
+
+    <string name="test_language">Test Language</string>
+    <string name="test_theme">Test Theme</string>
+    <string name="english">English</string>
+    <string name="arabic">العربية</string>
 </resources>

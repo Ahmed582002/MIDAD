@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="midad_navy">#A9C0D9</color>
+    <color name="midad_gold">#E5B566</color>
+
+    <color name="background">#101820</color>
+    <color name="surface">#192630</color>
+    <color name="surface_variant">#202E39</color>
+
+    <color name="text_primary">#EEF1F5</color>
+    <color name="text_secondary">#93A1B0</color>
+    <color name="text_hint">#758595</color>
+
+    <color name="border">#2B3B48</color>
+    <color name="divider">#263640</color>
+    <color name="success">#65B88B</color>
+    <color name="error">#EF7777</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="button_text">#101820</color>
+    <color name="button_text_accent">#101820</color>
+</resources>

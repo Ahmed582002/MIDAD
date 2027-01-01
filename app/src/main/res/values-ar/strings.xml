@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">مداد</string>
+    <string name="app_tagline">حيث تتدفق المعرفة</string>
+
+    <!-- Authentication -->
+    <string name="get_started">ابدأ الآن</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="create_account">إنشاء حساب</string>
+    <string name="name">الاسم بالكامل</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="continue_google">المتابعة باستخدام Google</string>
+    <string name="continue_guest">المتابعة كزائر</string>
+    <string name="already_have_account">لديك حساب بالفعل؟</string>
+    <string name="dont_have_account">ليس لديك حساب؟</string>
+
+    <!-- Interests -->
+    <string name="choose_interests">اختر اهتماماتك</string>
+    <string name="choose_language">اختر لغتك</string>
+    <string name="continue_text">متابعة</string>
+    <string name="skip">تخطي</string>
+    <string name="arabic_literature">الأدب العربي</string>
+
+    <!-- Navigation -->
+    <string name="home">الرئيسية</string>
+    <string name="explore">استكشف</string>
+    <string name="plans">الخطط</string>
+    <string name="library">مكتبتي</string>
+    <string name="community">المجتمع</string>
+
+    <!-- Home -->
+    <string name="recommended">موصى به</string>
+    <string name="continue_reading">تابع القراءة</string>
+    <string name="borrow_online">استعر عبر الإنترنت</string>
+    <string name="next_reading_plan">خطة القراءة التالية</string>
+    <string name="trending">الأكثر رواجًا</string>
+    <string name="reading_summary">ملخص القراءة</string>
+    <string name="popular_authors">كتّاب مشهورون</string>
+
+    <!-- Explore -->
+    <string name="books">الكتب</string>
+    <string name="authors">المؤلفون</string>
+    <string name="filters">التصفية</string>
+    <string name="sort_by">ترتيب حسب</string>
+    <string name="results">النتائج</string>
+    <string name="no_cover">لا يوجد غلاف</string>
+    <string name="minimum_rating">الحد الأدنى للتقييم</string>
+    <string name="publication_year">سنة النشر</string>
+    <string name="borrowable_only">الكتب المتاحة للاستعارة فقط</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="apply">تطبيق</string>
+
+    <!-- Book details -->
+    <string name="rating">التقييم</string>
+    <string name="want_to_read">أريد قراءته</string>
+    <string name="reading">قيد القراءة</string>
+    <string name="read">تمت قراءته</string>
+    <string name="add_to_collection">إضافة إلى مجموعة</string>
+    <string name="create_plan">إنشاء خطة</string>
+    <string name="description">الوصف</string>
+    <string name="first_sentence">الجملة الأولى</string>
+    <string name="subjects">الموضوعات</string>
+    <string name="places">الأماكن</string>
+    <string name="characters">الشخصيات</string>
+    <string name="other_editions">طبعات أخرى</string>
+    <string name="publisher">دار النشر</string>
+    <string name="isbn">الرقم الدولي للكتاب</string>
+
+    <!-- Reading plans -->
+    <string name="all">الكل</string>
+    <string name="completed">مكتملة</string>
+    <string name="will_read">سأقرأها</string>
+    <string name="new_plan">خطة جديدة</string>
+    <string name="reading_dashboard">لوحة متابعة القراءة</string>
+    <string name="total_pages">إجمالي الصفحات</string>
+    <string name="target_date">التاريخ المستهدف</string>
+    <string name="reminder_schedule">جدول التذكيرات</string>
+    <string name="goal_note">ملاحظات الهدف</string>
+    <string name="current_page">الصفحة الحالية</string>
+    <string name="save">حفظ</string>
+    <string name="reschedule">إعادة الجدولة</string>
+    <string name="add_google_calendar">إضافة إلى تقويم Google</string>
+    <string name="delete">حذف</string>
+
+    <!-- Library -->
+    <string name="favorites">المفضلة</string>
+    <string name="collections">المجموعات</string>
+    <string name="edit">تعديل</string>
+    <string name="add_books">إضافة كتب</string>
+    <string name="category">التصنيف</string>
+
+    <!-- Community -->
+    <string name="new_post">منشور جديد</string>
+    <string name="publish">نشر</string>
+    <string name="attach_book">إرفاق كتاب</string>
+    <string name="attach_image">إرفاق صورة</string>
+    <string name="report">إبلاغ</string>
+    <string name="guest_restricted">سجل الدخول للانضمام إلى المجتمع</string>
+    <string name="keep_browsing">مواصلة التصفح</string>
+
+    <!-- Profile -->
+    <string name="profile">الملف الشخصي</string>
+    <string name="settings">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="theme">المظهر</string>
+    <string name="light">فاتح</string>
+    <string name="dark">داكن</string>
+    <string name="system">حسب النظام</string>
+    <string name="sync">المزامنة</string>
+    <string name="clear_cache">مسح ذاكرة التخزين المؤقت</string>
+    <string name="log_out">تسجيل الخروج</string>
+    <string name="delete_account">حذف الحساب</string>
+    <string name="edit_profile">تعديل الملف الشخصي</string>
+    <string name="bio">نبذة شخصية</string>
+
+    <!-- Dashboard -->
+    <string name="pages_read">الصفحات المقروءة</string>
+    <string name="active_plans">الخطط النشطة</string>
+    <string name="monthly_pages">الصفحات الشهرية</string>
+
+    <string name="test_language">اختبار اللغة</string>
+    <string name="test_theme">اختبار المظهر</string>
+    <string name="english">الإنجليزية</string>
+    <string name="arabic">العربية</string>
+</resources>

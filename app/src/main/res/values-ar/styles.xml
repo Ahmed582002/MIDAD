@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Midad.Heading">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Midad.Heading.Large">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Midad.Heading.Medium">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Midad.Heading.Small">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Midad.Body">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Midad.Body.Medium">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Midad.Caption">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="Midad.Button">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/button_text</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Midad.Button.Gold">
+        <item name="android:fontFamily">@font/cairo</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/button_text_accent</item>
+        <item name="android:gravity">center</item>
+    </style>
+</resources>
